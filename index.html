@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>English AI</title><link rel="stylesheet" href="style.css"><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script></head>
+<body><main class="box">
+<section id="auth"><h1>ENGLISH <b>AI</b></h1><p>Aprenda inglês todos os dias.</p>
+<div class="tabs"><button id="loginTab">Entrar</button><button id="signupTab">Criar conta</button></div>
+<form id="loginForm"><input id="loginEmail" type="email" placeholder="Seu Gmail" required><input id="loginPassword" type="password" placeholder="Senha" required><button>Entrar</button><button type="button" id="forgot">Esqueci minha senha</button></form>
+<form id="signupForm" class="hide"><input id="name" placeholder="Seu nome" maxlength="32" required><input id="email" type="email" placeholder="Seu Gmail" required><input id="password" type="password" minlength="9" placeholder="Senha (mínimo 9 caracteres)" required><button>Criar conta</button></form><p id="authMsg"></p></section>
+<section id="app" class="hide"><header><h1>ENGLISH <b>AI</b></h1><button id="logout">Sair</button></header><h2>Olá, <span id="studentName"></span>!</h2><div class="stats"><article>Tempo de hoje<strong id="timeLeft">60:00</strong><small>Renova diariamente</small></article><article>Plano<strong>Grátis</strong></article></div>
+<nav><button data-view="home">Início</button><button data-view="lesson">Aprender</button><button data-view="chat">Conversar</button><button data-view="words">Vocabulário</button><button data-view="progress">Progresso</button><button data-view="vip">VIP</button><button data-view="settings">Conta</button></nav>
+<section id="home" class="panel"><h2>Vamos estudar?</h2><p>Escolha uma atividade e pratique um pouco todos os dias.</p></section>
+<section id="lesson" class="panel hide"><h2>LIGHT</h2><p>Significa luz. Pronúncia aproximada: “láit”.</p><p>O que significa “Good morning”?</p><button class="answer" data-ok="0">Boa noite</button><button class="answer" data-ok="1">Bom dia</button><button class="answer" data-ok="0">Até amanhã</button><p id="answerMsg"></p></section>
+<section id="chat" class="panel hide"><h2>Converse com a IA</h2><p>A conexão com a IA será feita por função segura no servidor. A chave da IA nunca deve ficar no navegador.</p><div id="chatLog"></div><form id="chatForm"><input id="chatText" placeholder="Escreva sua mensagem"><button>Enviar</button></form></section>
+<section id="words" class="panel hide"><h2>Vocabulário</h2><p>Hello — Olá — “relôu”</p><p>Water — Água — “uóter”</p><p>Light — Luz — “láit”</p><p>Thank you — Obrigado — “thénk iú”</p></section>
+<section id="progress" class="panel hide"><h2>Seu progresso</h2><p>Suas aulas concluídas aparecerão aqui.</p></section>
+<section id="vip" class="panel vip hide"><h2>ENGLISH AI GOLD</h2><p>R$ 10 por semana</p><p>R$ 50 por mês</p><p>R$ 500 por ano</p><p>Pix será ativado após integração com provedor e confirmação no servidor.</p></section>
+<section id="settings" class="panel hide"><h2>Configurações</h2><p id="accountEmail"></p><p>Para exclusão de conta, contate o suporte.</p></section></section></main>
+<script src="config.js"></script><script src="app.js"></script></body></html>
