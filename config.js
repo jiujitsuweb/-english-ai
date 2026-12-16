@@ -1,2 +1,3 @@
-// Use a URL do projeto e a chave publishable/anon. Nunca coloque service_role aqui.
-window.APP_CONFIG={URL:'COLE_A_URL_DO_SUPABASE',KEY:'COLE_A_CHAVE_PUBLICA_DO_SUPABASE'};
+const SUPABASE_URL = "https://wricjnbslvehywuhkemn.supabase.co";
+
+const SUPABASE_ANON_KEY = "sb_publishable_biypQA7NrUBAYvOn04PjMw_IU45Gy9f";
